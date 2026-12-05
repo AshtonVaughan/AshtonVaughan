@@ -71,12 +71,12 @@ It started at 9, guessing the passwords on my parents' devices so I could play g
 
 <!-- RECENT_START -->
 
+- `2026-11-24` &nbsp; [mac-cua](https://github.com/AshtonVaughan/mac-cua) &nbsp; fix: deferrals are not approvals (BUG\_0001)
 - `2026-11-24` &nbsp; [apple-dev-skill](https://github.com/AshtonVaughan/apple-dev-skill) &nbsp; Initial commit: apple-dev skill
 - `2026-07-16` &nbsp; [Nerve](https://github.com/AshtonVaughan/Nerve) &nbsp; docs: mark project as non-working and unmaintained
 - `2026-06-11` &nbsp; [tnmap](https://github.com/AshtonVaughan/tnmap) &nbsp; fix: correct stop-key in app docstring (ctrl+x)
 - `2026-06-11` &nbsp; [trading-engine](https://github.com/AshtonVaughan/trading-engine) &nbsp; fix: correct MT5Bridge constructor and dead feature\_engineer.py refs
 - `2026-05-09` &nbsp; [ashtonvaughan-com](https://github.com/AshtonVaughan/ashtonvaughan-com) &nbsp; init: static mirror of giveaways.com homepage
-- `2026-04-23` &nbsp; [somnus](https://github.com/AshtonVaughan/somnus) &nbsp; Initial commit: Somnus local-first RE orchestrator
 
 <!-- RECENT_END -->
 
