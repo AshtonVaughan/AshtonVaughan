@@ -71,7 +71,7 @@ It started at 9, guessing the passwords on my parents' devices so I could play g
 
 <!-- RECENT_START -->
 
-- `2026-12-06` &nbsp; [Devinhacker](https://github.com/AshtonVaughan/Devinhacker) &nbsp; Clarify: rotation respawns are lineage, not subagents — refusal kills the system
+- `2026-12-08` &nbsp; [Devinhacker](https://github.com/AshtonVaughan/Devinhacker) &nbsp; Fix state repo git bootstrap on Devin VMs
 - `2026-11-24` &nbsp; [mac-cua](https://github.com/AshtonVaughan/mac-cua) &nbsp; fix: deferrals are not approvals (BUG\_0001)
 - `2026-11-24` &nbsp; [apple-dev-skill](https://github.com/AshtonVaughan/apple-dev-skill) &nbsp; Initial commit: apple-dev skill
 - `2026-07-16` &nbsp; [Nerve](https://github.com/AshtonVaughan/Nerve) &nbsp; docs: mark project as non-working and unmaintained
