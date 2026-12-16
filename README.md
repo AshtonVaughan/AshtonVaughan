@@ -71,7 +71,7 @@ It started at 9, guessing the passwords on my parents' devices so I could play g
 
 <!-- RECENT_START -->
 
-- `2026-12-16` &nbsp; [Skydive](https://github.com/AshtonVaughan/Skydive) &nbsp; Fix takeover deadlocks, HUD steering, planner reliability, and app signing
+- `2026-12-16` &nbsp; [Skydive](https://github.com/AshtonVaughan/Skydive) &nbsp; Skydive v4: fix 104 QA bugs across stability, input safety, HUD UX, parser & speed
 - `2026-12-08` &nbsp; [dh-probe](https://github.com/AshtonVaughan/dh-probe) &nbsp; brace fix v2
 - `2026-12-08` &nbsp; [Devinhacker](https://github.com/AshtonVaughan/Devinhacker) &nbsp; Fix state repo git bootstrap on Devin VMs
 - `2026-11-24` &nbsp; [mac-cua](https://github.com/AshtonVaughan/mac-cua) &nbsp; fix: deferrals are not approvals (BUG\_0001)
