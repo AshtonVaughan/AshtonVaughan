@@ -71,12 +71,12 @@ It started at 9, guessing the passwords on my parents' devices so I could play g
 
 <!-- RECENT_START -->
 
+- `2026-12-23` &nbsp; [barraca-preview](https://github.com/AshtonVaughan/barraca-preview) &nbsp; Recut the custard tarts along the real edge of the crust
 - `2026-12-19` &nbsp; [Slipstream](https://github.com/AshtonVaughan/Slipstream) &nbsp; Fix capture cleanup on Swift 6.3 and resolve macOS build warnings
 - `2026-12-08` &nbsp; [dh-probe](https://github.com/AshtonVaughan/dh-probe) &nbsp; brace fix v2
 - `2026-12-08` &nbsp; [Devinhacker](https://github.com/AshtonVaughan/Devinhacker) &nbsp; Fix state repo git bootstrap on Devin VMs
 - `2026-11-24` &nbsp; [mac-cua](https://github.com/AshtonVaughan/mac-cua) &nbsp; fix: deferrals are not approvals (BUG\_0001)
 - `2026-11-24` &nbsp; [apple-dev-skill](https://github.com/AshtonVaughan/apple-dev-skill) &nbsp; Initial commit: apple-dev skill
-- `2026-07-16` &nbsp; [Nerve](https://github.com/AshtonVaughan/Nerve) &nbsp; docs: mark project as non-working and unmaintained
 
 <!-- RECENT_END -->
 
